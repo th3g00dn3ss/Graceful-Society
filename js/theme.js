@@ -16,6 +16,9 @@ export const PRESETS = {
     violet: { label: 'Violet', accent: '#a78bfa', bg: '#0f0b1a', surface: '#0c0816' },
     forest: { label: 'Forest', accent: '#34d399', bg: '#0a1210', surface: '#08100d' },
     crimson: { label: 'Crimson', accent: '#f87171', bg: '#130a0b', surface: '#100808' },
+    ocean: { label: 'Ocean', accent: '#00c6ff', bg: '#000b13', surface: '#0a141b' },
+    earth: { label: 'Earth', accent: '#8d6e63', bg: '#171310', surface: '#111111' },
+    sunset: { label: 'Sunset', accent: '#ff6b6b', bg: '#1a0000', surface: '#0d050a' },
 };
 
 export const FONTS = {
