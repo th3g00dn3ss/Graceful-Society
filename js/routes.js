@@ -1,7 +1,6 @@
 import Home from './pages/Home.js';
 import List from './pages/List.js';
 import Leaderboard from './pages/Leaderboard.js';
-import Changelog from './pages/Changelog.js';
 import Submit from './pages/Submit.js';
 import SubmitLevel from './pages/SubmitLevel.js';
 import Settings from './pages/Settings.js';
