@@ -8,14 +8,13 @@
 
 Can I use the Shitty List template?
 
-- Sure. Credits to the shitty list are embedded onto this template so keep that in.
+- Sure. Credits to the shitty list are embedded onto this template so keep that that in.
 
 The website isn't loading! What can I do?
 
 - Since no webhost is perfect, downtime is expected. You can either wait till the
   website is back online or you can do some behind the scene stuff and run it
   locally.
-
 ---
 
 ### Usage FAQ
@@ -37,7 +36,6 @@ What are some common reasons for the website not loading?
 - The most common cause is missing commas and inverted commas, or extra commas at the end of
   the last lines within list entries. A good way to find the error-causing lines can be found
   by using `Inspect Element` and going to the `Console` tab.
-
 ---
 
 ## More Coming Soon!
