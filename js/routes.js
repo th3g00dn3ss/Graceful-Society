@@ -11,7 +11,6 @@ export default [
     { path: '/', component: Home },
     { path: '/list', component: List },
     { path: '/leaderboard', component: Leaderboard },
-    { path: '/changelog', component: Changelog },
     { path: '/submit', component: Submit },
     { path: '/submit-level', component: SubmitLevel },
     { path: '/settings', component: Settings },
