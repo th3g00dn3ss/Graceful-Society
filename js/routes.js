@@ -5,11 +5,13 @@ import Submit from './pages/Submit.js';
 import SubmitLevel from './pages/SubmitLevel.js';
 import Settings from './pages/Settings.js';
 import Profile from './pages/Profile.js';
+import Upcoming from './pages/Upcoming.js';
 
 export default [
     { path: '/', component: Home },
     { path: '/list', component: List },
     { path: '/leaderboard', component: Leaderboard },
+    { path: '/upcoming', component: Upcoming },
     { path: '/submit', component: Submit },
     { path: '/submit-level', component: SubmitLevel },
     { path: '/settings', component: Settings },
